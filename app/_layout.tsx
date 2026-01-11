@@ -11,6 +11,7 @@ import { useThemeColor } from "@/hooks/use-theme-color";
 import { Stack } from "expo-router";
 import { allRoutes } from "@/constants/Routes";
 
+
 export default function RootLayout() {
   const backgroundColor = useThemeColor({}, "background");
   const colorScheme = useColorScheme(); // averiguar mas sobre el useColorScheme

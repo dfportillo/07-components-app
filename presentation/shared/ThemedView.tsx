@@ -19,7 +19,7 @@ const ThemedView = ({
   bgColor,
 }: ThemedViewProps) => {
   const backgroundColor = bgColor ?? useThemeColor({}, "background");
-  const safeArea = useSafeAreaInsets()
+  const safeArea = useSafeAreaInsets();
   return (
     //className="  bg-light-background dark:bg-dark-background"
     <View
@@ -28,9 +28,9 @@ const ThemedView = ({
           backgroundColor: backgroundColor,
           flex: 1,
           paddingTop: safe ? safeArea.top : 0,
-          marginHorizontal: margin?10:0
+          marginHorizontal: margin ? 10 : 0,
         },
-        style
+        style,
       ]}
       className={className}
     >
