@@ -2,7 +2,6 @@ import ThemdSwitch from '@/presentation/shared/ThemdSwitch';
 import { ThemedCard } from '@/presentation/shared/ThemedCard';
 import ThemedView from '@/presentation/shared/ThemedView';
 import { useState } from 'react';
-import { Switch } from 'react-native';
 
 type States = {
   isActive:boolean,
